@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+  
+  <!-- HERO -->
+  <section class="hero">
+    <h2>You are invited to the wedding of</h2>
+    <h1>Ahmed & Fatima</h1>
+    <p>December 20, 2026 • 3:00 PM</p>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="countdown">
+    <h2>Countdown</h2>
+    <div id="timer"></div>
+  </section>
+  <!-- MUSIC -->
+  <audio id="music" loop autoplay>
+    <source src="Baraka Allahu Lakuma.mp3" type="audio/mp3">
+  </audio>
+
+  <button class="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <h2>Our Moments</h2>
+    <h2>You are invited to the wedding of</h2>
+    <div class="grid">
+     <img src="R.pneg">
+    </div>
+  </section>
+  <div id="hearts"></div>
+  
+  <!-- LOCATION -->
+  <section class="location">
+    <h2>Venue</h2>
+    <p>Grand Harmony Hall, Addis Ababa</p>
+
+    <a class="btn"
+       href="https://www.google.com/maps"
+       target="_blank">
+       📍 Get Directions
+    </a>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp">
+    <h2>RSVP</h2>
+<input id="name" placeholder="Your Name">
+
+<input id="phone" placeholder="Phone Number">
+
+<select id="attendance">
+  <option value="" disabled selected>Will you attend?</option>
+  <option value="Yes">Yes</option>
+  <option value="No">No</option>
+</select>
+
+<textarea id="message" placeholder="Message (optional)"></textarea>
+</select>
+
+<button class="btn" onclick="sendRSVP()">Send RSVP</button>
+  </section>
+  
+</section>
+
+  <footer>
+    <p>Made with ❤️ for our special day</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

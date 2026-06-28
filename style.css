@@ -1,0 +1,254 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7c1ce;
+  color: #333;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 30px;
+  background: url("g2.jpeg") center/cover no-repeat;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 40px;
+  
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+}
+
+/* COUNTDOWN */
+#timer {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* GALLERY */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+.grid img {
+  width: 75%;
+  border-radius: 10px;
+}
+.music-btn {
+    width: 100%;
+    max-width: 320px;
+    display: block;
+    margin: 15px auto;
+    
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+
+    background: #d81b60;   /* same red as RSVP button */
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* hover effect */
+.music-btn:hover {
+    transform: scale(1.05);
+    background: #c2185b;
+}
+
+/* click effect */
+.music-btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.btn {
+    background: #d81b60;
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Hover effect (desktop) */
+.btn:hover {
+    transform: scale(1.05);
+    background: #c2185b;
+}
+
+/* Click effect (important) */
+.btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+/* RSVP */
+/* ===== RSVP FORM GRID (4 in row style) ===== */
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 12px;
+    max-width: 400px;
+    margin: auto;
+}
+
+/* Inputs inside grid */
+input,
+select,
+textarea {
+    width: 90%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* Make message full width */
+textarea {
+    grid-column: span 2; /* takes full row */
+    resize: none;
+    height: 80px;
+}
+
+/* Make button full width */
+.btn {
+    grid-column: span 2;
+    width: 10%;
+    padding: 14px;
+    border-radius: 25px;
+}
+.heart{
+
+position:fixed;
+bottom:-30px;
+
+font-size:25px;
+color: #d81b60;
+
+animation:floatUp 6s linear forwards;
+
+}
+
+@keyframes floatUp{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+.fade-section{
+
+opacity:0;
+
+transform:translateY(60px);
+
+transition:1s;
+
+}
+
+.fade-section.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+.invitation-card{
+    width:90%;
+    max-width:700px;
+    margin:auto;
+    padding:30px;
+    border-radius:20px;
+}
+@media (max-width:768px){
+
+    .invitation-card{
+        width:95%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:32px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    p{
+        font-size:16px;
+    }
+
+    .ring-bg{
+        width:250px;
+        height:250px;
+    }
+
+}
+img{
+    max-width:100%;
+    height:auto;
+    
+}
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+body{
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+/* Mobile */
+@media (max-width:768px){}
+
+/* Tablet */
+@media (min-width:769px) and (max-width:1024px){}
+
+/* Desktop */
+@media (min-width:1025px){}
